@@ -8,41 +8,33 @@ export const SITE_CONFIG = {
 export const DRINKS = [
   {
     name: "Caipirinha de morango",
-    description:
-      "O classico brasileiro com cachaca artesanal e frutas frescas.",
+    description: "",
     time: "5 min",
-    image: "/images/caipirinha_de_morango.jpeg",
+    image: "/images/caipirinha-de-morango.jpeg",
   },
   {
-    name: "Caipirinha de kiwi com morango",
-    description: "Drink tropical refrescante com vodka e curacao azul.",
+    name: "Caipirinha de morango com kiwi",
+    description: "",
     time: "4 min",
-    image: "/images/images02.jpeg",
+    image: "/images/caipirinha-de-morango-com-kiwi.jpeg",
   },
   {
-    name: "Mojito Cubano",
-    description: "Refrescante cocktail cubano com hortela fresca e rum.",
+    name: "Caipirinha de morango com maracuja",
+    description: "",
     time: "6 min",
-    image: "/images/images03.jpeg",
+    image: "/images/caipirinha-de-morango-com-maracuja.jpeg",
   },
   {
-    name: "Margarita Premium",
-    description:
-      "Tequila premium com triple sec e limao fresco na borda salgada.",
-    time: "3 min",
-    image: "/images/images04.jpeg",
-  },
-  {
-    name: "Pina Colada",
+    name: "Caipirinha de paçoca",
     description: "Sabor tropical que transporta voce direto para o Caribe.",
     time: "7 min",
-    image: "/images/images.jpeg",
+    image: "/images/caipirinha-de-paçoca.jpeg",
   },
   {
-    name: "Negroni",
-    description: "Amargo na medida certa, elegante e irresistivel.",
-    time: "8 min",
-    image: "/images/negroni.jpg",
+    name: "Caipirinha de açaí",
+    description: "",
+    time: "3 min",
+    image: "/images/caipirinha-de-acai.jpeg",
   },
 ] as const;
 
