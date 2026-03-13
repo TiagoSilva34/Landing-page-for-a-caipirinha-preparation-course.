@@ -35,12 +35,20 @@ function DrinkCard({ drink }: { readonly drink: (typeof DRINKS)[number] }) {
 export function DrinksSection() {
   return (
     <section id="drinks" className="bg-secondary/50 py-20 md:py-28">
+      <div className="relative flex justify-center">
+        <Image
+          src="/images/logo.png"
+          alt="Logo"
+          className="absolute rounded-full bottom-8 border-4 border-gray-700"
+          width={150}
+          height={150}
+        />
+      </div>
       <div className="mx-auto max-w-6xl px-4">
         <SectionHeading
-          title="Alguns drinks que voce vai aprender"
-          subtitle="Cocktails classicos, drinks autorais, shots, bebidas premium e muito mais."
+          title="Algumas receitas de caipirinha que você vai aprender"
+          subtitle="bebidas premium e muito mais."
         />
-
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {DRINKS.map((drink) => (
             <DrinkCard key={drink.name} drink={drink} />
