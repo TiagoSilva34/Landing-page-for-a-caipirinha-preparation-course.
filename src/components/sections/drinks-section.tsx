@@ -54,14 +54,6 @@ export function DrinksSection() {
             <DrinkCard key={drink.name} drink={drink} />
           ))}
         </div>
-
-        <p className="mt-10 text-center text-lg text-muted-foreground">
-          E muito mais...{" "}
-          <span className="font-semibold text-foreground">
-            Sao +200 receitas incriveis!
-          </span>
-        </p>
-
         <div className="mt-8 flex justify-center">
           <CtaButton size="lg" />
         </div>
