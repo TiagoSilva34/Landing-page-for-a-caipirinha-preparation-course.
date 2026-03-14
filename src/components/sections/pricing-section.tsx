@@ -4,7 +4,7 @@ import { Button } from "@/src/components/ui/button";
 import { SectionHeading } from "@/src/components/shared/section-heading";
 import { PRICING_PLANS } from "@/src/lib/constants";
 import { cn } from "@/src/lib/utils";
-import type { PricingPlan } from "@/src/lib/types";
+import type { PricingPlan } from "@/src/types/types";
 
 function PricingCard({ plan }: { readonly plan: PricingPlan }) {
   return (
@@ -78,7 +78,7 @@ export function PricingSection() {
       <div className="mx-auto max-w-4xl px-4">
         <SectionHeading
           title="Escolha sua oferta"
-          subtitle="Invista em voce e comece a surpreender hoje mesmo."
+          subtitle="Invista em você e comece a surpreender hoje mesmo."
         />
 
         <div className="grid gap-8 md:grid-cols-2">
