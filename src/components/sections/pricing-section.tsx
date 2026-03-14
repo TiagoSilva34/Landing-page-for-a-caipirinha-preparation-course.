@@ -86,13 +86,6 @@ export function PricingSection() {
             <PricingCard key={plan.id} plan={plan} />
           ))}
         </div>
-
-        <div className="mt-10 flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-sm text-muted-foreground">
-          <span>Acesso no celular, computador ou tablet</span>
-          <span>Pode ser impresso</span>
-          <span>Para iniciantes e profissionais</span>
-          <span>Acesso vitalicio</span>
-        </div>
       </div>
     </section>
   );
