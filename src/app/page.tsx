@@ -10,6 +10,7 @@ import { PricingSection } from "@/src/components/sections/pricing-section";
 // import { FaqSection } from "@/src/components/sections/faq-section";
 import { FooterSection } from "@/src/components/sections/footer-section";
 import { FloatingCta } from "@/src/components/shared/floating-cta";
+import { Biography } from "../components/sections/biography";
 
 export default function LandingPage() {
   return (
@@ -23,6 +24,7 @@ export default function LandingPage() {
         <TestimonialsSection />
         {/* <BonusesSection /> */}
         <PricingSection />
+        <Biography />
         {/* <GuaranteeSection /> */}
         {/* <FaqSection /> */}
         <FooterSection />
