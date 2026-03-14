@@ -26,7 +26,7 @@ export const DRINKS = [
   },
   {
     name: "Caipirinha de paçoca",
-    description: "Sabor tropical que transporta voce direto para o Caribe.",
+    description: "",
     time: "7 min",
     image: "/images/caipirinha-de-paçoca.jpeg",
   },
