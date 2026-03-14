@@ -6,7 +6,7 @@ export function AudienceSection() {
   return (
     <section className="py-20 md:py-28">
       <div className="mx-auto max-w-4xl px-4">
-        <SectionHeading title="Perfeito para voce que e..." />
+        <SectionHeading title="Perfeito para voce que é..." />
 
         <ul className="grid gap-4 sm:grid-cols-2" role="list">
           {TARGET_AUDIENCE.map((item) => (
